@@ -13,6 +13,10 @@ Compte 30 à 45 minutes, sur une bonne connexion internet. Tu n'as besoin d'aucu
    ```
    bash ~/Downloads/kit-install-mac/installer-mac.sh
    ```
+   Si tu as téléchargé le kit depuis GitHub (bouton **Code**, puis **Download ZIP**), le dossier s'appelle `kit-install-mac-meteo-main` : la ligne devient
+   ```
+   bash ~/Downloads/kit-install-mac-meteo-main/installer-mac.sh
+   ```
 4. Suis les messages à l'écran. Quand **Docker Desktop** s'ouvre, clique sur **Accept**, puis sur **Skip** si on te propose de créer un compte.
 
 Pourquoi le Terminal et pas Claude Code pour cette étape ? Certaines installations demandent ton mot de passe Mac, et Claude Code ne peut pas le saisir à ta place.
